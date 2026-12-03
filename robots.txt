@@ -1,5 +1,2 @@
 User-agent: *
 Allow: /
-Disallow: /thanks.html
-
-Sitemap: https://sponsor.kbnupes.com/sitemap.xml
