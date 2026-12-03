@@ -200,7 +200,8 @@ footer.site a:hover{text-decoration:underline}
         <svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1a5 5 0 0 0-5 5v4H5v13h14V10h-2V6a5 5 0 0 0-5-5zm-3 9V6a3 3 0 1 1 6 0v4z"/></svg>
         Secure checkout on kbnupes.com
       </div>
-      <p class="check">Prefer to pay by check? <a id="checkLink" target="_blank" rel="noopener">Arrange a pickup</a></p>
+      <p class="check">Prefer to pay by check or cash? <a id="checkLink" target="_blank" rel="noopener">Arrange a pickup</a></p>
+      <p class="check">Sponsoring by check or cash? <a id="logoLink" target="_blank" rel="noopener">Upload your logo</a></p>
     </div>
   </section>
 </div>
@@ -217,6 +218,7 @@ const $ = (id) => document.getElementById(id);
 const money = (n) => "$" + Number(n).toLocaleString("en-US", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
 $("navTix").href = EVENTBRITE_URL;
 $("checkLink").href = CHECK_PICKUP_FORM_URL;
+$("logoLink").href = CHECK_PICKUP_FORM_URL;
 $("note").textContent = NOTE;
 let sel = null;
 const tiles = $("tiles");
