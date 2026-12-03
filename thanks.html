@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thank you | Krimson Cheer Sponsorship</title><meta name="robots" content="noindex">
+<link rel="icon" href="https://static.wixstatic.com/media/01a510_cbb678eb217a4206949137f859bce3e6~mv2.png">
+<style>
+:root{--k:#70201A;--d:#440E0C;--g:#FBF6EC;--t:#DCC2A3}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--g);color:var(--d)}
+.top{background:var(--d);padding:10px 24px}.top a{color:var(--g);text-decoration:none;display:flex;align-items:center;gap:12px;font-family:Georgia,serif;letter-spacing:.08em}
+.top img{width:44px;height:44px;border-radius:50%}
+.card{max-width:560px;margin:32px auto;background:#fff;border-radius:10px;box-shadow:0 6px 24px #440e0c33;padding:24px}
+h1{font-family:Georgia,serif;color:var(--k);margin-top:0}a{color:var(--k)}
+.btn{display:inline-block;background:var(--k);color:var(--g);padding:12px 18px;border-radius:8px;text-decoration:none;margin-top:8px}
+</style></head><body>
+<nav class="top"><a href="https://www.kbnupes.com"><img src="kb-logo.png" alt="Kappa Beta logo">Krimson Cheer</a></nav>
+<div class="card">
+<h1>Thank you for sponsoring Krimson Cheer!</h1>
+<p id="ord"></p>
+<p>Your receipt and confirmation were emailed to you from kbnupes.com.</p>
+<p><strong>Business sponsors:</strong> if you didn't add a logo link at checkout, please email a square (1:1) logo, PNG or SVG, at least 1000x1000 px, to <a href="mailto:info@kbnupes.com?subject=Krimson%20Cheer%20sponsor%20logo">info@kbnupes.com</a> with your order number.</p>
+<p>VIP seating and recognition are confirmed with the organizer.</p>
+<a class="btn" href="https://www.kbnupes.com/krimsoncheer">Back to Krimson Cheer</a>
+</div>
+<script>
+const n = new URLSearchParams(location.search).get("orderNumber");
+if (n) document.getElementById("ord").textContent = "Order number: " + n;
+</script>
+</body></html>
