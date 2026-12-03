@@ -15,6 +15,6 @@ export const TIERS = [
 // "Other amount" = Wix pay-what-you-want ticket, minimum $25.
 export const OTHER = { id: "additional-support", name: "Additional Support", min: 25, max: 100000, ticketId: "72e00117-11d8-40e6-94b5-77a33299709b" };
 
-export const CHECK_PICKUP_FORM_URL = "https://greatwhiteagency.wixforms.com/f/7534075623342343216";
+export const CHECK_PICKUP_FORM_URL = "https://www.kbnupes.com/pay-by-check";
 export const EVENTBRITE_URL = "https://www.eventbrite.com/e/krimson-cheer-memphis-premier-holiday-experience-presented-by-ka-tickets-2004411223928";
 export const NOTE = "VIP seating and recognition are confirmed with the organizer.";
