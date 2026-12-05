@@ -1,0 +1,60 @@
+[
+  {
+    "id": "cannon",
+    "name": "Cannon Chiropractic",
+    "logo": "/preview/assets/logos/cannon.png",
+    "href": "https://www.cannonchiropractic.com/",
+    "source": "Official white logo, cannonchiropractic.com (CannonChiropractic_LOGO_White)"
+  },
+  {
+    "id": "allstate",
+    "name": "Allstate · Realis Sanders Agency",
+    "logo": "/preview/assets/logos/allstate.png",
+    "href": "https://agents.allstate.com/realis-sanders-memphis-tn.html",
+    "source": "Official Allstate wordmark and Good Hands icon from allstate.com, composited. Agent page linked. No separate agency logo file was published."
+  },
+  {
+    "id": "servicemaster",
+    "name": "ServiceMaster Clean",
+    "logo": "/preview/assets/logos/servicemaster.png",
+    "href": "https://www.servicemasterclean.com/servicemaster-facilities-maintenance/",
+    "detail": "Memphis · Troy Watson",
+    "source": "National ServiceMaster logo from servicemaster.com/wp-content/uploads/2021/04/ServiceMaster-Logo.svg. The franchise site returned 403, so a franchise-only lockup was not downloaded. Tile links to the Memphis franchise (W. Troy Watson, CEO)."
+  },
+  {
+    "id": "great-white",
+    "name": "Great White Agency",
+    "logo": "/preview/assets/logos/great-white.png",
+    "href": "https://greatwhiteagency.com/",
+    "source": "Official mark from greatwhiteagency.com (static.wixstatic.com 01a510_10c0612f617f45c995cd87da6b4f37fb)"
+  },
+  {
+    "id": "downtown-memphis",
+    "name": "Downtown Memphis Commission",
+    "logo": "/preview/assets/logos/downtown-memphis.png",
+    "href": "https://www.downtownmemphis.com/",
+    "source": "Official logo SVG linked from downtownmemphis.com (ctycms.com/tn-memphis/dmc-logo-h-rgb.svg)"
+  },
+  {
+    "id": "express-towing",
+    "name": "Express Towing & Recovery",
+    "logo": "/preview/assets/logos/express-towing.png",
+    "href": "https://901expresstowing.com/",
+    "detail": "901-244-6318",
+    "source": "Official logo from 901expresstowing.com/wp-content/uploads/2025/05/Logo-scaled.png. Real website confirmed for Memphis, phone 901-244-6318."
+  },
+  {
+    "id": "kevin-woods",
+    "name": "Kevin Woods",
+    "logo": "/preview/assets/logos/kevin-woods.png",
+    "href": null,
+    "source": "No public logo found. Custom monogram tile, not a link."
+  },
+  {
+    "id": "andre-dean",
+    "name": "Andre Dean",
+    "logo": "/preview/assets/logos/andre-dean.png",
+    "href": null,
+    "source": "No public logo found. Custom monogram tile, not a link."
+  }
+]
