@@ -53,9 +53,9 @@
 <main id="main">
   <section class="band-cream event-intro" aria-labelledby="event-title">
     <div class="wrap">
-      <div class="video-stage video-lead">
-        <img class="video-poster" src="https://static.wixstatic.com/media/01a510_f6a42e29c8f14e5f95b7e1e7eb6c1b93f000.jpg" width="716" height="1214" alt="Krimson Cheer film frame: a chapter lapel pin, with the line Benefiting the Kappa Endowment Fund.">
-        <video muted autoplay loop playsinline preload="none" poster="https://static.wixstatic.com/media/01a510_f6a42e29c8f14e5f95b7e1e7eb6c1b93f000.jpg" data-src="https://video.wixstatic.com/video/01a510_f6a42e29c8f14e5f95b7e1e7eb6c1b93/360p/mp4/file.mp4"></video>
+      <div class="video-stage video-portrait">
+        <img class="video-poster" src="/preview/assets/video/krimson-poster.jpg" width="1080" height="1920" alt="Krimson Cheer title card: four women in evening wear, December 26, 2026 at Central Station, 8 PM to 1 AM.">
+        <video muted autoplay loop playsinline preload="none" poster="/preview/assets/video/krimson-poster.jpg" data-src="/preview/assets/video/krimson-loop.mp4"></video>
       </div>
       <div class="event-layout" style="margin-top:16px">
       <figure class="poster">
@@ -78,6 +78,7 @@
           <a class="btn btn-line" href="https://www.instagram.com/krimson_cheer_kappabeta/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr"> (opens in a new tab)</span></a>
           <a class="btn btn-line" href="https://sponsor.kbnupes.com/">Become a sponsor</a>
           <a class="btn btn-line" href="https://www.kbnupes.com/pay-by-check">Pay by check</a>
+          <button class="btn btn-line" type="button" data-promo-open>Watch the promo</button>
         </div>
       </div>
       </div>
@@ -164,6 +165,12 @@
     <p class="preview-note">Design preview of kbnupes.com/krimsoncheer. Checkout still runs on the live site. This page is not indexed.</p>
   </div>
 </footer>
+<dialog id="promo-dialog" class="promo-dialog" aria-label="Krimson Cheer promo">
+  <form method="dialog">
+    <button class="promo-close" type="submit">Close</button>
+  </form>
+  <video controls playsinline preload="none" poster="/preview/assets/video/krimson-poster.jpg" data-full="/preview/assets/video/krimson-promo.mp4"></video>
+</dialog>
 <script src="/preview/js/nav.js" defer></script>
 <script src="/preview/js/sponsors.js" defer></script>
 </body>
