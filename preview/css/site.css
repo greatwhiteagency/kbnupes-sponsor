@@ -730,3 +730,35 @@ a.sponsor:hover {
 .prose { display: grid; gap: 12px; max-width: 44rem; }
 .prose h2 { font-size: 1.45rem; }
 .prose p { color: var(--ink); }
+
+.video-stage {
+  position: relative;
+  background: #14080a;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+.video-stage .video-poster,
+.video-stage video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #14080a;
+}
+.video-stage video { position: absolute; inset: 0; }
+.video-lead { aspect-ratio: 4 / 3; }
+.video-lead .video-poster,
+.video-lead video { object-fit: cover; object-position: center; }
+.video-wide { aspect-ratio: 2 / 1; margin-top: 16px; border-radius: 14px; }
+.video-wide .video-poster,
+.video-wide video { object-fit: cover; }
+.hero .krimson-sponsors {
+  grid-column: 1 / -1;
+  background: var(--deep);
+  color: var(--cream);
+  padding: 4px 0 28px;
+}
+.hero .krimson-sponsors .eyebrow { color: var(--gold); }
+.event.featured { outline: 2px solid var(--crimson); }
+@media (prefers-reduced-motion: reduce) {
+  .video-stage video { display: none; }
+}

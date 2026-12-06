@@ -17,3 +17,13 @@
     btn.textContent = "Menu";
   });
 })();
+
+(function () {
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.querySelectorAll("video[data-src]").forEach(function (video) {
+    if (reduce) return;
+    video.src = video.getAttribute("data-src");
+    var play = video.play();
+    if (play && play.catch) play.catch(function () {});
+  });
+})();
