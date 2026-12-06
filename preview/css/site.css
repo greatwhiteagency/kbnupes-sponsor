@@ -762,3 +762,57 @@ a.sponsor:hover {
 @media (prefers-reduced-motion: reduce) {
   .video-stage video { display: none; }
 }
+
+.video-stage.video-portrait {
+  aspect-ratio: 9 / 16;
+  width: min(100%, calc(68vh * 9 / 16), 400px);
+  margin-inline: auto;
+}
+.video-stage.video-portrait .video-poster,
+.video-stage.video-portrait video {
+  object-fit: cover;
+  object-position: center;
+  aspect-ratio: auto;
+  height: 100%;
+}
+@media (min-width: 900px) {
+  .hero { grid-template-columns: auto minmax(0, 1fr); align-items: stretch; }
+  .hero .video-stage.video-portrait { width: min(34vw, 400px); margin: 0; }
+}
+
+button.btn { font: inherit; cursor: pointer; }
+
+.promo-dialog {
+  width: min(420px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  padding: 0;
+  border: 0;
+  background: #14080a;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.promo-dialog::backdrop { background: rgba(12, 6, 8, 0.78); }
+.promo-dialog video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: calc(100vh - 32px);
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  background: #14080a;
+}
+.promo-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--cream);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}

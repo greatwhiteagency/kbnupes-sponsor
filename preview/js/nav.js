@@ -20,10 +20,34 @@
 
 (function () {
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  document.querySelectorAll("video[data-src]").forEach(function (video) {
+  document.querySelectorAll(".video-stage video[data-src]").forEach(function (video) {
     if (reduce) return;
     video.src = video.getAttribute("data-src");
     var play = video.play();
     if (play && play.catch) play.catch(function () {});
+  });
+})();
+
+(function () {
+  var dialog = document.getElementById("promo-dialog");
+  if (!dialog) return;
+  var video = dialog.querySelector("video");
+
+  document.querySelectorAll("[data-promo-open]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      if (video && !video.getAttribute("src")) video.src = video.getAttribute("data-full");
+      dialog.showModal();
+      if (!video) return;
+      var play = video.play();
+      if (play && play.catch) play.catch(function () {});
+    });
+  });
+
+  dialog.addEventListener("close", function () {
+    if (video) video.pause();
+  });
+
+  dialog.addEventListener("click", function (event) {
+    if (event.target === dialog) dialog.close();
   });
 })();
