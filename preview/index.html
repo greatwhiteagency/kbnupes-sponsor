@@ -36,8 +36,9 @@
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
   <nav id="site-nav" class="nav" aria-label="Primary">
     <a href="/preview/krimson-cheer/">Krimson Cheer</a>
-    <a href="https://www.kbnupes.com/event-list">Events</a>
-    <a href="https://www.kbnupes.com/pricing-plans/list">KB Monthly Giving</a>
+    <a href="/preview/nuperow/">Nupe Row</a>
+    <a href="/preview/event-list/">Events</a>
+    <a href="/preview/pricing-plans/list/">KB Monthly Giving</a>
     <details class="members">
       <summary>Member Page</summary>
       <div class="members-menu">
@@ -47,34 +48,62 @@
         <a href="https://www.kbnupes.com/members-area/my/my-wallet">My Wallet</a>
       </div>
     </details>
-    <a href="https://www.kbnupes.com/nuperow">Nupe Row</a>
   </nav>
 </header>
 
 <main id="main">
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-media">
-      <img src="/preview/assets/photos/krimson-hero.jpg" width="1600" height="900" alt="Krimson Cheer at Central Station, with red uplighting and illuminated KRIMSON and CHEER letters around the DJ booth.">
+  <section class="hero" id="krimson" aria-labelledby="hero-title">
+    <div class="hero-media video-stage">
+      <img class="video-poster" src="https://static.wixstatic.com/media/01a510_f6a42e29c8f14e5f95b7e1e7eb6c1b93f000.jpg" width="716" height="1214" alt="Krimson Cheer film frame: a chapter lapel pin, with the line Benefiting the Kappa Endowment Fund.">
+      <video class="hero-video" muted autoplay loop playsinline preload="none" poster="https://static.wixstatic.com/media/01a510_f6a42e29c8f14e5f95b7e1e7eb6c1b93f000.jpg" data-src="https://video.wixstatic.com/video/01a510_f6a42e29c8f14e5f95b7e1e7eb6c1b93/360p/mp4/file.mp4"></video>
     </div>
     <div class="hero-copy">
-      <p class="eyebrow">Kappa Beta Alumni Association</p>
+      <p class="eyebrow">Saturday, Dec 26, 2026 · Central Station</p>
       <h1 id="hero-title">Krimson Cheer: A Holiday Tradition</h1>
-      <p class="hero-meta">Saturday, Dec 26, 2026 · 8 PM to 1 AM · Central Station</p>
+      <p class="hero-meta">8 PM to 1 AM · Presented by the Kappa Beta Alumni Association</p>
       <div class="actions">
         <a class="btn btn-solid" href="https://www.eventbrite.com/e/krimson-cheer-memphis-premier-holiday-experience-presented-by-ka-tickets-2004411223928" target="_blank" rel="noopener noreferrer">Get Tickets<span class="sr"> (opens in a new tab)</span></a>
-        <a class="btn btn-line" href="https://www.instagram.com/krimson_cheer_kappabeta/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr"> (opens in a new tab)</span></a>
-        <a class="btn btn-line" href="/preview/krimson-cheer/">Learn More</a>
+        <a class="btn btn-line" href="https://sponsor.kbnupes.com/">Become a sponsor</a>
+        <a class="btn btn-line" href="/preview/krimson-cheer/">The night</a>
+      </div>
+    </div>
+    <div class="krimson-sponsors">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">With thanks</p>
+          <h2 id="sponsors-title">Sponsors</h2>
+          <p class="quiet">The Kappa Beta Alumni Association extends its sincere appreciation to all sponsors and guests for making Krimson Cheer an unforgettable evening.</p>
+        </div>
+        <div data-sponsors></div>
       </div>
     </div>
   </section>
 
-  <section class="band-cream" id="honors" aria-labelledby="honors-title">
+  <section class="band-cream" aria-labelledby="nuperow-title">
+    <div class="wrap">
+      <article class="feature">
+        <img src="/preview/assets/photos/nuperow.jpg" width="1200" height="800" alt="Crowd at Nupe Row during Southern Heritage Classic weekend in Memphis.">
+        <div class="feature-copy">
+          <p class="eyebrow">September 12, 2026</p>
+          <h2 id="nuperow-title">The ultimate Southern Heritage Classic tailgate</h2>
+          <p>Nupe Row is where the Southern Heritage Classic experience begins. Enjoy live entertainment from The Kickback, incredible food, local vendors, reserved parking, Nupes on the grill, and the energy of thousands of fans coming together for Memphis’ ultimate game day celebration.</p>
+          <p class="lede">Tailgate 11 AM–7 PM · Middle College High School</p>
+          <div class="actions">
+            <a class="btn btn-solid" href="/preview/nuperow/">Learn more</a>
+            <a class="btn btn-line" href="https://www.kbnupes.com/event-details/nupe-row-v-parking">Buy parking passes</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="band-paper" id="honors" aria-labelledby="honors-title">
     <div class="wrap">
       <div class="split">
         <div>
-          <p class="eyebrow">80th South Central Province Council</p>
-          <h2 id="honors-title">Congratulations Kappa Beta Chapter</h2>
-          <p class="lede">Kappa Beta recognized for excellence at the 80th South Central Province Council, earning Chapter of the Year, Website of the Year, Brother of the Year, and Student of the Year honors.</p>
+          <p class="eyebrow">Accomplishments</p>
+          <h2 id="honors-title">Chapter of the Year, and a yard that keeps building</h2>
+          <p class="lede">Kappa Beta was recognized for excellence at the 80th South Central Province Council, earning Chapter of the Year, Website of the Year, Brother of the Year, and Student of the Year. Brothers of Kappa Alpha Psi have held Mr. University of Memphis for five years straight.</p>
           <p style="margin-top:12px"><a href="https://www.instagram.com/p/DXCJmVUAVo0/" target="_blank" rel="noopener noreferrer">Learn more<span class="sr"> (opens in a new tab)</span></a></p>
         </div>
         <ul class="award-grid">
@@ -117,7 +146,9 @@
         <li><strong>March 22</strong><span>Charter date, 1980</span></li>
         <li><strong>Memphis</strong><span>University of Memphis chapter</span></li>
         <li><strong>Guide Right</strong><span>Mentorship for the next line</span></li>
-        <li><strong>Endowment</strong><span>Scholarships that stay funded</span></li>
+        <li><strong>Endowment</strong><span>Kappa Beta Endowment Fund</span></li>
+        <li><strong>5 years</strong><span>Mr. University of Memphis</span></li>
+        <li><strong>Middle College</strong><span>Scholarships, mentoring, programs</span></li>
       </ul>
     </div>
   </section>
@@ -137,7 +168,7 @@
         <article class="way">
           <h3>Get active</h3>
           <p>Contribute money, time &amp; talent to KB. Monthly gifts fund scholarships, Guide Right, and the events that carry the chapter.</p>
-          <a href="https://www.kbnupes.com/pricing-plans/list">KB Monthly Giving</a>
+          <a href="/preview/pricing-plans/list/">KB Monthly Giving</a>
         </article>
         <article class="way">
           <h3>Achievement</h3>
@@ -145,24 +176,6 @@
           <a href="#honors">See the honors</a>
         </article>
       </div>
-    </div>
-  </section>
-
-  <section class="band-cream" aria-labelledby="nuperow-title">
-    <div class="wrap">
-      <article class="feature">
-        <img src="/preview/assets/photos/nuperow.jpg" width="1200" height="800" alt="Crowd at Nupe Row during Southern Heritage Classic weekend in Memphis.">
-        <div class="feature-copy">
-          <p class="eyebrow">September 12, 2026</p>
-          <h2 id="nuperow-title">The ultimate Southern Heritage Classic tailgate</h2>
-          <p>Nupe Row is where the Southern Heritage Classic experience begins. Enjoy live entertainment from The Kickback, incredible food, local vendors, reserved parking, Nupes on the grill, and the energy of thousands of fans coming together for Memphis’ ultimate game day celebration.</p>
-          <p class="lede">Tailgate 11 AM–7 PM · Middle College High School</p>
-          <div class="actions">
-            <a class="btn btn-solid" href="https://www.kbnupes.com/nuperow">Learn more</a>
-            <a class="btn btn-line" href="https://www.kbnupes.com/event-details/nupe-row-v-parking">Buy parking passes</a>
-          </div>
-        </div>
-      </article>
     </div>
   </section>
 
@@ -176,17 +189,6 @@
     </div>
   </section>
 
-  <section class="band-dark" aria-labelledby="partners-title">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Krimson Cheer</p>
-        <h2 id="partners-title">Sponsors</h2>
-        <p class="quiet">The Kappa Beta Alumni Association extends its sincere appreciation to all sponsors and guests for making Krimson Cheer an unforgettable evening.</p>
-      </div>
-      <div data-sponsors></div>
-      <p style="margin-top:16px"><a href="/preview/krimson-cheer/#sponsors" style="color:var(--gold)">Read the thank-you</a></p>
-    </div>
-  </section>
 </main>
 
 <footer class="foot">
@@ -199,9 +201,9 @@
       <h2>Visit</h2>
       <ul>
         <li><a href="/preview/krimson-cheer/">Krimson Cheer</a></li>
-        <li><a href="https://www.kbnupes.com/event-list">Events</a></li>
-        <li><a href="https://www.kbnupes.com/nuperow">Nupe Row</a></li>
-        <li><a href="https://www.kbnupes.com/pricing-plans/list">Monthly giving</a></li>
+        <li><a href="/preview/nuperow/">Nupe Row</a></li>
+        <li><a href="/preview/event-list/">Events</a></li>
+        <li><a href="/preview/pricing-plans/list/">Monthly giving</a></li>
       </ul>
     </div>
     <div>

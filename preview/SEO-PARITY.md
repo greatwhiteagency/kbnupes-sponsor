@@ -33,7 +33,14 @@ Captured from the live site on December 5, 2026.
 - Meta description: Experience Nupe Row + The Kickback, the ultimate Southern Heritage Classic tailgate in Memphis featuring live music, food, vendors, reserved parking, and community. Join the waitlist today.
 - og:image: https://static.wixstatic.com/media/01a510_dd326f1bbff244d996e0913ea61cfedb~mv2.jpg/v1/fill/w_1464,h_732,al_c/01a510_dd326f1bbff244d996e0913ea61cfedb~mv2.jpg
 - Canonical: https://www.kbnupes.com/nuperow
-- Plan: Keep `/nuperow`. Not rebuilt in this preview. The homepage feature links here and to the parking event below.
+- Preview path: `/preview/nuperow/`
+- Preview title: Nupe Row + The Kickback | Ultimate Southern Heritage Classic Tailgate
+- Preview meta description: same string as live
+- Preview og:title: same string as live
+- Preview og:description: same string as live
+- Preview og:image: same URL as live
+- Plan: Keep `/nuperow`. The preview mirrors that slug under `/preview/nuperow/`. On cutover, serve this page at `/nuperow`.
+- Headless wiring: Buy parking passes → `https://www.kbnupes.com/event-details/nupe-row-v-parking`. Join the waitlist → `https://www.kbnupes.com/event-details/nupe-row-the-kickback-waitlist`. Become a sponsor → `tel:+19012404367` (the live page’s sponsor control). Member login stays on Wix.
 
 ### https://www.kbnupes.com/event-list
 
@@ -41,7 +48,11 @@ Captured from the live site on December 5, 2026.
 - Meta description: Explore upcoming Kappa Beta Alumni events, reunions, and community programs. Stay connected with the Kappa Beta Nupes and support the University of Memphis chapter.
 - og:image: https://static.wixstatic.com/media/01a510_840ab8fd771a42b3888578b420e2397b%7Emv2.png/v1/fit/w_2500,h_1330,al_c/01a510_840ab8fd771a42b3888578b420e2397b%7Emv2.png
 - Canonical: https://www.kbnupes.com/event-list
-- Plan: Keep `/event-list`. Likely still rendered by Wix Events after cutover. Preserve title, description, and og:image.
+- Preview path: `/preview/event-list/`
+- Preview title, meta description, og:title, og:description, og:image: same as live
+- Plan: Keep `/event-list`. The preview mirrors that slug. Ticket and registration controls stay on Wix until events are headless.
+- Headless wiring: Nupe Row V Parking details → `https://www.kbnupes.com/event-details/nupe-row-v-parking`. Live list and waitlist → `https://www.kbnupes.com/event-list` and `https://www.kbnupes.com/event-details/nupe-row-the-kickback-waitlist`. Krimson Cheer tickets → Eventbrite `2004411223928`. Member “My events” → `https://www.kbnupes.com/members-area/my/events`.
+- Open question: the live list shows only Nupe Row V Parking. The preview also lists Krimson Cheer, labeled as not yet on the live list, because the homepage and `/krimsoncheer` publish it.
 
 ### https://www.kbnupes.com/pay-by-check
 
@@ -59,7 +70,15 @@ Captured from the live site on December 5, 2026.
 - Meta description: none published
 - og:image: https://static.wixstatic.com/media/01a510_840ab8fd771a42b3888578b420e2397b%7Emv2.png/v1/fit/w_2500,h_1330,al_c/01a510_840ab8fd771a42b3888578b420e2397b%7Emv2.png
 - Canonical: https://www.kbnupes.com/pricing-plans/list
-- Plan: Keep this path. Pricing plans and recurring gifts stay on Wix. Do not replace the checkout with a static page.
+- Preview path: `/preview/pricing-plans/list/`
+- Preview title: Plans & Pricing | KB Nupes
+- Preview meta description: omitted, matching live (none published)
+- Preview og:title: Plans & Pricing | KB Nupes
+- Preview og:description: omitted, matching live
+- Preview og:image: same URL as live
+- Plan: Keep `/pricing-plans/list`. The preview mirrors that slug. Do not replace plan checkout with a static page.
+- Headless wiring: every Buy now button → `https://www.kbnupes.com/pricing-plans/list`. Wallet → `https://www.kbnupes.com/members-area/my/my-wallet`.
+- Open question: the live page publishes no meta description and no og:description. The Best Value badge sits on Krimson Donor in this preview; the live DOM order is ambiguous and an earlier read placed that badge on the $50 plan.
 
 ### https://www.kbnupes.com/event-details/nupe-row-v-parking
 
@@ -83,7 +102,14 @@ Captured from the live site on December 5, 2026.
 - Meta description: none published
 - og:image: same default `01a510_840ab8fd771a42b3888578b420e2397b` image used by Events and Plans
 - Canonical: https://www.kbnupes.com/blank
-- Plan: Placeholder contact form (first name, last name, email, message). Do not promote `/blank` as a finished URL. If the form moves, 301 `/blank` to the new contact path. The homepage “Boost your business” block on the live site posts into this kind of Wix form; the preview does not fake a form that does not submit.
+- Preview path: `/preview/blank/`
+- Preview title: Contact Us | KB Nupes
+- Preview meta description: omitted, matching live (none published)
+- Preview og:title: Contact Us | KB Nupes
+- Preview og:description: omitted, matching live
+- Preview og:image: same URL as live
+- Plan: Keep `/blank` until a real contact slug exists, then 301 `/blank` to it. The preview uses the live slug so parity can be checked.
+- Headless wiring: Submit goes to `https://www.kbnupes.com/blank`. The preview does not store messages. The live footer Accessibility Statement still points at `/`, not a real statement.
 
 ### https://www.kbnupes.com/blank-2
 
@@ -91,7 +117,14 @@ Captured from the live site on December 5, 2026.
 - Meta description: none published
 - og:image: same default `01a510_840ab8fd771a42b3888578b420e2397b` image
 - Canonical: https://www.kbnupes.com/blank-2
-- Plan: Unpublished Wix template privacy policy. The live footer “Privacy Policy” and “Accessibility Statement” both link to `/`, not to this page. Do not preserve the template title. Write a real privacy URL at cutover and 301 `/blank-2` only if something external links to it.
+- Preview path: `/preview/blank-2/`
+- Preview title: Copy of Privacy policy | KB Nupes
+- Preview meta description: omitted, matching live (none published)
+- Preview og:title: Copy of Privacy policy | KB Nupes
+- Preview og:description: omitted, matching live
+- Preview og:image: same URL as live
+- Plan: The published text is a Wix template, not a Kappa Beta policy. The preview keeps that title and text so the strings match. Write a real policy at cutover. The live footer Privacy Policy link points at `/`, not `/blank-2`. 301 `/blank-2` only if something external links to it.
+- Open question: should the cutover keep the awkward live title “Copy of Privacy policy | KB Nupes”, or replace it once a real policy exists?
 
 ### Member area (Wix, keep as-is)
 
@@ -125,7 +158,7 @@ On cutover, publish one sitemap that still lists the preserved URLs. Do not list
 
 ## Logos and links that could not be taken whole
 
-Sponsor marks are separate files in `/preview/assets/logos/`, driven by `/preview/data/sponsors.json`. Business tiles open in a new tab. Kevin Woods and Andre Dean are monogram tiles and are not links. Reference graphic was not sliced.
+Sponsor marks are separate files in `/preview/assets/logos/`, driven by `/preview/data/sponsors.json`. Business tiles open in a new tab. Kevin Woods and Andre Dean are full-name wordmarks and are not links. Reference graphic was not sliced.
 
 | Sponsor | Linked | Logo source |
 | --- | --- | --- |
