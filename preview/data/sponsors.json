@@ -56,5 +56,12 @@
     "logo": "/preview/assets/logos/andre-dean.png",
     "href": null,
     "source": "No public logo found. Custom monogram tile, not a link."
+  },
+  {
+    "id": "rollover-company",
+    "name": "The Rollover Company",
+    "logo": "/preview/assets/logos/rollover-company.png",
+    "href": "https://www.rollovercompany.com/",
+    "source": "Approved horizontal logo, cream on transparent. Website https://www.rollovercompany.com/."
   }
 ]
