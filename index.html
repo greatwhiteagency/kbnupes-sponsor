@@ -133,12 +133,20 @@ a{color:var(--k)}
 .other input::placeholder{font-weight:500;color:#9a7d6e}
 .other .min{font-size:.75rem;color:var(--muted);white-space:nowrap;font-weight:600}
 
-/* What's included — only when a package is chosen */
-.perks{margin:12px 0 0;border:1px solid var(--line);border-radius:8px;background:var(--g);padding:10px 12px;font-size:.9rem;color:var(--ink)}
-.perks[hidden]{display:none}
-.perks strong{display:block;color:var(--k);font-size:.82rem;font-weight:700;letter-spacing:.02em;text-transform:uppercase;margin-bottom:2px}
-.perks ul{margin:4px 0 0;padding-left:18px}
-.perks li{margin:2px 0}
+/* Sponsorship opportunities — visible before an amount is chosen */
+.opps{margin:14px 0 0;padding-top:14px;border-top:1px solid var(--line)}
+.opps h3{margin:0 0 12px;font-size:1.08rem;font-weight:800;color:var(--d);letter-spacing:-.01em}
+.opp-list{list-style:none;margin:0;padding:0}
+.opp{min-width:0}
+.opp + .opp{margin-top:11px;padding-top:11px;border-top:1px solid var(--line)}
+.opp-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px 12px}
+.opp-name{margin:0;min-width:0;font-size:1rem;font-weight:800;line-height:1.3;color:var(--d)}
+.opp-avail{font-weight:400;font-size:.82em;color:var(--muted)}
+.opp-price{flex:none;margin:0;font-size:1.08rem;font-weight:800;letter-spacing:-.02em;color:var(--k);white-space:nowrap}
+.opp ul{margin:5px 0 0;padding-left:1.15rem;list-style-type:disc}
+.opp li::marker{color:var(--ink)}
+.opp li{margin:2px 0;font-size:.92rem;line-height:1.4;overflow-wrap:break-word}
+.opp-note{margin:12px 0 0;color:var(--muted);font-size:.8rem;line-height:1.45}
 .err{color:#9b1c1c;font-size:.88rem;font-weight:600;margin:8px 0 0;min-height:0}
 .err:empty{display:none}
 
@@ -176,7 +184,7 @@ a.sponsor:hover{border-color:var(--gold);color:var(--g)}
   .top{padding:8px 28px}
   .stage{padding:28px 24px 36px}
   .hero h1{font-size:1.85rem}
-  .card{max-width:480px;padding:28px 28px 18px}
+  .card{max-width:560px;padding:28px 28px 18px}
   .tile .amt{font-size:1.85rem}
   .sponsors{padding:8px 24px 28px}
   .sponsor img{height:68px}
@@ -207,7 +215,58 @@ a.sponsor:hover{border-color:var(--gold);color:var(--g)}
     <h2 id="h">Choose an amount</h2>
     <p class="fee">KB covers processing fees — nothing is added at checkout.</p>
     <div class="tiles" id="tiles" role="group" aria-label="Sponsorship amount"></div>
-    <div class="perks" id="perks" hidden></div>
+    <section class="opps" aria-labelledby="opps-title">
+      <h3 id="opps-title">Sponsorship opportunities</h3>
+      <ul class="opp-list">
+        <li class="opp">
+          <div class="opp-head">
+            <h4 class="opp-name">Community Supporter</h4>
+            <p class="opp-price">$500</p>
+          </div>
+          <ul>
+            <li>2 event tickets</li>
+            <li>Logo on Step and Repeat banner</li>
+          </ul>
+        </li>
+        <li class="opp">
+          <div class="opp-head">
+            <h4 class="opp-name">Holiday Sponsor <span class="opp-avail">(10 Available)</span></h4>
+            <p class="opp-price">$1,000</p>
+          </div>
+          <ul>
+            <li>4 event tickets</li>
+            <li>Logo on Step and Repeat banner and social media promos</li>
+          </ul>
+        </li>
+        <li class="opp">
+          <div class="opp-head">
+            <h4 class="opp-name">Krimson Sponsor <span class="opp-avail">(4 Available)</span></h4>
+            <p class="opp-price">$2,500</p>
+          </div>
+          <ul>
+            <li>Reserved Sponsor booth for 8</li>
+            <li>Logo on event screens</li>
+            <li>Logo on Step and Repeat banner</li>
+            <li>Social media post</li>
+            <li>Live acknowledgment</li>
+          </ul>
+        </li>
+        <li class="opp">
+          <div class="opp-head">
+            <h4 class="opp-name">Presenting Sponsor <span class="opp-avail">(1 available)</span></h4>
+            <p class="opp-price">$5,000</p>
+          </div>
+          <ul>
+            <li>Exclusive reserved VIP section for Presenting Sponsor and guests</li>
+            <li>20 event tickets</li>
+            <li>Top logo placement on Step and Repeat banner and event screens</li>
+            <li>Dedicated social media post</li>
+            <li>Live recognition throughout event</li>
+          </ul>
+        </li>
+      </ul>
+      <p class="opp-note">VIP seating and recognition are confirmed with the organizer.</p>
+    </section>
     <p class="err" id="err" role="alert"></p>
     <div class="cta">
       <button class="go" id="go" disabled>Choose an amount</button>
@@ -273,25 +332,19 @@ function choose(id) {
 }
 function render() {
   $("err").textContent = "";
-  const go = $("go"), perks = $("perks");
+  const go = $("go");
   if (!sel) {
     go.disabled = true; go.textContent = "Choose an amount";
-    perks.hidden = true; perks.innerHTML = "";
     return;
   }
   if (sel === OTHER.id) {
     const v = otherValue();
-    perks.hidden = false;
-    perks.innerHTML = `<strong>Additional Support</strong>Any amount of $${OTHER.min} or more.`;
     if (v === null) { go.disabled = true; go.textContent = "Enter an amount"; return; }
     if (v < OTHER.min) { go.disabled = true; go.textContent = `Minimum is $${OTHER.min}`; return; }
     if (v > OTHER.max) { go.disabled = true; go.textContent = `For more than ${money(OTHER.max)}, contact us`; return; }
     go.disabled = false; go.textContent = `Continue with ${money(v)}`; return;
   }
   const t = TIERS.find((x) => x.id === sel);
-  perks.hidden = false;
-  perks.innerHTML = `<strong>What's included</strong><ul></ul>`;
-  for (const b of t.benefits) { const li = document.createElement("li"); li.textContent = b; perks.querySelector("ul").append(li); }
   go.disabled = false; go.textContent = `Continue with ${money(t.price)}`;
 }
 $("go").onclick = async () => {
