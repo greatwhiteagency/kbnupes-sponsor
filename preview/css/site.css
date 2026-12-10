@@ -467,12 +467,14 @@ section { padding: 28px 0; }
 /* Sponsors */
 .sponsor-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
   list-style: none;
   margin: 18px 0 0;
   padding: 0;
 }
+
+.sponsor-grid > li { min-width: 0; }
 
 .sponsor {
   display: flex;
@@ -507,6 +509,8 @@ a.sponsor:hover {
   font-weight: 600;
   letter-spacing: -0.01em;
   line-height: 1.25;
+  max-width: 100%;
+  overflow-wrap: break-word;
 }
 
 .sponsor-detail {
@@ -518,12 +522,11 @@ a.sponsor:hover {
 .sponsor-error { color: var(--gold); }
 
 @media (min-width: 720px) {
-  .sponsor-grid { grid-template-columns: repeat(3, 1fr); }
   .sponsor img { height: 84px; }
 }
 
-@media (min-width: 1040px) {
-  .sponsor-grid { grid-template-columns: repeat(4, 1fr); }
+@media (min-width: 900px) {
+  .sponsor-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
 
 /* Krimson layout */
