@@ -32,12 +32,6 @@
           label.className = "sponsor-name";
           label.textContent = item.name;
           node.appendChild(label);
-          if (item.detail) {
-            var detail = document.createElement("span");
-            detail.className = "sponsor-detail";
-            detail.textContent = item.detail;
-            node.appendChild(detail);
-          }
           if (linked) {
             var sr = document.createElement("span");
             sr.className = "sr";

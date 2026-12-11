@@ -518,12 +518,6 @@ a.sponsor:hover {
   overflow-wrap: break-word;
 }
 
-.sponsor-detail {
-  font-size: 0.75rem;
-  color: var(--gold);
-  font-weight: 600;
-}
-
 .sponsor-error { color: var(--gold); }
 
 @media (min-width: 720px) {
@@ -531,11 +525,7 @@ a.sponsor:hover {
 }
 
 @media (min-width: 900px) {
-  .sponsor-grid { grid-template-columns: repeat(10, minmax(0, 1fr)); }
-  .sponsor-grid > li { grid-column: span 2; }
-  /* 12 sponsors: rows of 5, 5, then 2 centered */
-  .sponsor-grid > li:nth-child(11) { grid-column: 4 / span 2; }
-  .sponsor-grid > li:nth-child(12) { grid-column: 6 / span 2; }
+  .sponsor-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 /* Krimson layout */

@@ -177,7 +177,6 @@ footer.site a:hover{text-decoration:underline}
 a.sponsor:hover{border-color:var(--gold);color:var(--g)}
 .sponsor img{width:100%;height:64px;object-fit:contain;object-position:center}
 .sponsor-name{font-size:.78rem;font-weight:700;line-height:1.25;max-width:100%;overflow-wrap:break-word}
-.sponsor-detail{font-size:.72rem;font-weight:600;color:var(--gold);max-width:100%;overflow-wrap:break-word}
 .sponsor-error{text-align:center;color:var(--t);margin:0}
 
 @media (min-width:768px){
@@ -191,10 +190,7 @@ a.sponsor:hover{border-color:var(--gold);color:var(--g)}
 }
 @media (min-width:900px){
   .sponsors{max-width:1120px}
-  .sponsor-grid{grid-template-columns:repeat(10,minmax(0,1fr))}
-  .sponsor-grid>li{grid-column:span 2}
-  .sponsor-grid>li:nth-child(11){grid-column:4 / span 2}
-  .sponsor-grid>li:nth-child(12){grid-column:6 / span 2}
+  .sponsor-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
   .sponsor img{height:78px}
 }
 @media (max-width:380px){
