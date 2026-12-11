@@ -518,12 +518,6 @@ a.sponsor:hover {
   overflow-wrap: break-word;
 }
 
-.sponsor-detail {
-  font-size: 0.75rem;
-  color: var(--gold);
-  font-weight: 600;
-}
-
 .sponsor-error { color: var(--gold); }
 
 @media (min-width: 720px) {
