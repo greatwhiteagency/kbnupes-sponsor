@@ -467,11 +467,16 @@ section { padding: 28px 0; }
 /* Sponsors */
 .sponsor-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
   list-style: none;
   margin: 18px 0 0;
   padding: 0;
+}
+
+.sponsor-grid > li {
+  min-width: 0;
+  display: flex;
 }
 
 .sponsor {
@@ -480,6 +485,7 @@ section { padding: 28px 0; }
   align-items: center;
   justify-content: center;
   gap: 8px;
+  width: 100%;
   min-height: 168px;
   height: 100%;
   padding: 14px 10px 12px;
@@ -500,6 +506,7 @@ a.sponsor:hover {
   width: 100%;
   height: 76px;
   object-fit: contain;
+  object-position: center;
 }
 
 .sponsor-name {
@@ -507,6 +514,8 @@ a.sponsor:hover {
   font-weight: 600;
   letter-spacing: -0.01em;
   line-height: 1.25;
+  max-width: 100%;
+  overflow-wrap: break-word;
 }
 
 .sponsor-detail {
@@ -518,12 +527,15 @@ a.sponsor:hover {
 .sponsor-error { color: var(--gold); }
 
 @media (min-width: 720px) {
-  .sponsor-grid { grid-template-columns: repeat(3, 1fr); }
   .sponsor img { height: 84px; }
 }
 
-@media (min-width: 1040px) {
-  .sponsor-grid { grid-template-columns: repeat(4, 1fr); }
+@media (min-width: 900px) {
+  .sponsor-grid { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+  .sponsor-grid > li { grid-column: span 2; }
+  /* 12 sponsors: rows of 5, 5, then 2 centered */
+  .sponsor-grid > li:nth-child(11) { grid-column: 4 / span 2; }
+  .sponsor-grid > li:nth-child(12) { grid-column: 6 / span 2; }
 }
 
 /* Krimson layout */

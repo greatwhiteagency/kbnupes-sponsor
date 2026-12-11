@@ -63,5 +63,26 @@
     "logo": "/preview/assets/logos/rollover-company.png",
     "href": "https://www.rollovercompany.com/",
     "source": "Approved horizontal logo, cream on transparent. Website https://www.rollovercompany.com/."
+  },
+  {
+    "id": "joris-tracie-ray",
+    "name": "Drs. Joris & Tracie Ray",
+    "logo": "/preview/assets/logos/joris-tracie-ray.png",
+    "href": null,
+    "source": "Provided gold and crimson logo. Black background removed. Individuals, not a link."
+  },
+  {
+    "id": "cgi-entertainment",
+    "name": "CGI Entertainment",
+    "logo": "/preview/assets/logos/cgi-entertainment.png",
+    "href": "https://cgientertainment.com/",
+    "source": "Provided cream logo on transparent. Website https://cgientertainment.com/."
+  },
+  {
+    "id": "prestigious-placement",
+    "name": "Prestigious Placement",
+    "logo": "/preview/assets/logos/prestigious-placement.png",
+    "href": "https://ppincjobs.com/",
+    "source": "Provided cream logo on transparent. Website https://ppincjobs.com/."
   }
 ]
