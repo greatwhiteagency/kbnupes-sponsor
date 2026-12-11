@@ -24,7 +24,7 @@
           }
           var img = document.createElement("img");
           img.src = item.logo;
-          img.alt = "";
+          img.alt = item.name;
           img.width = 280;
           img.height = 120;
           node.appendChild(img);
