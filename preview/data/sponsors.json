@@ -18,7 +18,6 @@
     "name": "ServiceMaster Clean",
     "logo": "/preview/assets/logos/servicemaster.png",
     "href": "https://www.servicemasterclean.com/servicemaster-facilities-maintenance/",
-    "detail": "Memphis · Troy Watson",
     "source": "National ServiceMaster logo from servicemaster.com/wp-content/uploads/2021/04/ServiceMaster-Logo.svg. The franchise site returned 403, so a franchise-only lockup was not downloaded. Tile links to the Memphis franchise (W. Troy Watson, CEO)."
   },
   {
@@ -40,7 +39,6 @@
     "name": "Express Towing & Recovery",
     "logo": "/preview/assets/logos/express-towing.png",
     "href": "https://901expresstowing.com/",
-    "detail": "901-244-6318",
     "source": "Official logo from 901expresstowing.com/wp-content/uploads/2025/05/Logo-scaled.png. Real website confirmed for Memphis, phone 901-244-6318."
   },
   {
@@ -84,5 +82,19 @@
     "logo": "/preview/assets/logos/prestigious-placement.png",
     "href": "https://ppincjobs.com/",
     "source": "Provided cream logo on transparent. Website https://ppincjobs.com/."
+  },
+  {
+    "id": "freedmens-financial",
+    "name": "Freedmen's Financial Group",
+    "logo": "/preview/assets/logos/freedmens-financial.png",
+    "href": null,
+    "source": "Provided shield-and-key logo. Recolored cream on transparent; tagline dropped. https://freedmensfinancial.com/ did not return 200, so the tile is not a link."
+  },
+  {
+    "id": "groovy-greyhound",
+    "name": "Groovy Greyhound Coffee & Creamery",
+    "logo": "/preview/assets/logos/groovy-greyhound.png",
+    "href": "https://groovygreyhoundcc.com/",
+    "source": "Provided mark, recolored cream on transparent. West Memphis shop site https://groovygreyhoundcc.com/ returned 200."
   }
 ]

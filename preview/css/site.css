@@ -466,8 +466,9 @@ section { padding: 28px 0; }
 
 /* Sponsors */
 .sponsor-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 10px;
   list-style: none;
   margin: 18px 0 0;
@@ -477,6 +478,8 @@ section { padding: 28px 0; }
 .sponsor-grid > li {
   min-width: 0;
   display: flex;
+  flex: 0 0 calc((100% - 10px) / 2);
+  max-width: calc((100% - 10px) / 2);
 }
 
 .sponsor {
@@ -486,8 +489,8 @@ section { padding: 28px 0; }
   justify-content: center;
   gap: 8px;
   width: 100%;
-  min-height: 168px;
-  height: 100%;
+  flex: 1;
+  min-height: 176px;
   padding: 14px 10px 12px;
   border-radius: 14px;
   background: #14080a;
@@ -509,6 +512,8 @@ a.sponsor:hover {
   object-position: center;
 }
 
+.sponsor img[src*="freedmens-financial.png"] { transform: scale(0.82); }
+
 .sponsor-name {
   font-size: 0.82rem;
   font-weight: 600;
@@ -518,12 +523,6 @@ a.sponsor:hover {
   overflow-wrap: break-word;
 }
 
-.sponsor-detail {
-  font-size: 0.75rem;
-  color: var(--gold);
-  font-weight: 600;
-}
-
 .sponsor-error { color: var(--gold); }
 
 @media (min-width: 720px) {
@@ -531,11 +530,12 @@ a.sponsor:hover {
 }
 
 @media (min-width: 900px) {
-  .sponsor-grid { grid-template-columns: repeat(10, minmax(0, 1fr)); }
-  .sponsor-grid > li { grid-column: span 2; }
-  /* 12 sponsors: rows of 5, 5, then 2 centered */
-  .sponsor-grid > li:nth-child(11) { grid-column: 4 / span 2; }
-  .sponsor-grid > li:nth-child(12) { grid-column: 6 / span 2; }
+  .sponsor-grid > li {
+    flex-basis: calc((100% - 30px) / 4);
+    max-width: calc((100% - 30px) / 4);
+  }
+  .sponsor { min-height: 188px; }
+  .sponsor img { height: 92px; }
 }
 
 /* Krimson layout */
