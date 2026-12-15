@@ -512,6 +512,8 @@ a.sponsor:hover {
   object-position: center;
 }
 
+.sponsor img[src*="freedmens-financial.png"] { transform: scale(0.82); }
+
 .sponsor-name {
   font-size: 0.82rem;
   font-weight: 600;
