@@ -82,5 +82,19 @@
     "logo": "/preview/assets/logos/prestigious-placement.png",
     "href": "https://ppincjobs.com/",
     "source": "Provided cream logo on transparent. Website https://ppincjobs.com/."
+  },
+  {
+    "id": "freedmens-financial",
+    "name": "Freedmen's Financial Group",
+    "logo": "/preview/assets/logos/freedmens-financial.png",
+    "href": null,
+    "source": "Provided shield-and-key logo. Recolored cream on transparent; tagline dropped. https://freedmensfinancial.com/ did not return 200, so the tile is not a link."
+  },
+  {
+    "id": "groovy-greyhound",
+    "name": "Groovy Greyhound Coffee & Creamery",
+    "logo": "/preview/assets/logos/groovy-greyhound.png",
+    "href": "https://groovygreyhoundcc.com/",
+    "source": "Provided mark, recolored cream on transparent. West Memphis shop site https://groovygreyhoundcc.com/ returned 200."
   }
 ]
