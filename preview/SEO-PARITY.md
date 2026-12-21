@@ -170,8 +170,14 @@ Sponsor marks are separate files in `/preview/assets/logos/`, driven by `/previe
 | Express Towing & Recovery | https://901expresstowing.com/ | Official logo from `901expresstowing.com/wp-content/uploads/2025/05/Logo-scaled.png`. The site is real and lists 901-244-6318, Memphis. |
 | Kevin Woods | not linked | No public logo found. |
 | Andre Dean | not linked | No public logo found. |
+| The Rollover Company | https://www.rollovercompany.com/ | Approved horizontal logo, cream on transparent. |
+| Drs. Joris & Tracie Ray | not linked | Provided gold and crimson logo. Black background removed. Individuals, not a link. |
+| CGI Entertainment | https://cgientertainment.com/ | Provided cream logo on transparent. |
+| Freedmen's Financial Group | not linked | Provided shield-and-key logo. Recolored cream on transparent; tagline dropped. Site did not return 200, so the tile is not a link. |
+| Groovy Greyhound Coffee & Creamery | https://groovygreyhoundcc.com/ | Provided mark, recolored cream on transparent. |
+| Oteka Technologies | https://otekatech.com/ | Official color lockup SVG from otekatech.com (`logo_Oteka.svg`), matching the provided mark. Recolored cream `#FBF6EC` on transparent. |
 
-All eight marks were redrawn in white so they share one weight on the dark grid. Color originals were not recolored in a way that changes the lettering.
+Sponsor marks are cream `#FBF6EC` on the dark grid. Color originals were recolored without changing the lettering.
 
 ## Design reference that did not resolve
 
