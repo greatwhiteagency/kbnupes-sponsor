@@ -164,7 +164,7 @@ Sponsor marks are separate files in `/preview/assets/logos/`, driven by `/previe
 | --- | --- | --- |
 | Cannon Chiropractic | https://www.cannonchiropractic.com/ | Official white logo from the Cannon site (`CannonChiropractic_LOGO_White` on their CDN). |
 | Allstate · Realis Sanders Agency | https://agents.allstate.com/realis-sanders-memphis-tn.html | Official Allstate wordmark and Good Hands icon extracted from allstate.com. The agent page returned HTTP 403 to a direct fetch, so there is no separate “Realis Sanders Agency” logo file. The agency name is the tile label. |
-| ServiceMaster Clean | https://www.servicemasterclean.com/servicemaster-facilities-maintenance/ | National ServiceMaster logo from `servicemaster.com/wp-content/uploads/2021/04/ServiceMaster-Logo.svg`. The Memphis franchise page (W. Troy Watson, President/CEO, ServiceMaster Facilities Maintenance) returned HTTP 403, so a franchise-specific lockup was not downloaded. The tile name says ServiceMaster Clean. |
+| ServiceMaster Clean | https://www.servicemasterclean.com/servicemaster-facilities-maintenance/ | Provided ServiceMaster Clean lockup, cream `#FBF6EC` on transparent. Tile links to the Memphis franchise (W. Troy Watson, President/CEO, ServiceMaster Facilities Maintenance). |
 | Great White Agency | https://greatwhiteagency.com/ | Official GW mark from greatwhiteagency.com (`01a510_10c0612f617f45c995cd87da6b4f37fb` on static.wixstatic.com). |
 | Downtown Memphis Commission | https://www.downtownmemphis.com/ | Official horizontal logo SVG linked from downtownmemphis.com (`https://ctycms.com/tn-memphis/dmc-logo-h-rgb.svg`). |
 | Express Towing & Recovery | https://901expresstowing.com/ | Official logo from `901expresstowing.com/wp-content/uploads/2025/05/Logo-scaled.png`. The site is real and lists 901-244-6318, Memphis. |
@@ -174,7 +174,7 @@ Sponsor marks are separate files in `/preview/assets/logos/`, driven by `/previe
 | Drs. Joris & Tracie Ray | not linked | Provided gold and crimson logo. Black background removed. Individuals, not a link. |
 | CGI Entertainment | https://cgientertainment.com/ | Provided cream logo on transparent. |
 | Freedmen's Financial Group | not linked | Provided shield-and-key logo. Recolored cream on transparent; tagline dropped. Site did not return 200, so the tile is not a link. |
-| Groovy Greyhound Coffee & Creamery | https://groovygreyhoundcc.com/ | Provided mark, recolored cream on transparent. |
+| Groovy Greyhound Coffee & Creamery | https://groovygreyhoundcc.com/ | Provided lockup (dog head and wordmark), cream `#FBF6EC` on transparent. |
 | Oteka Technologies | https://otekatech.com/ | Official color lockup SVG from otekatech.com (`logo_Oteka.svg`), matching the provided mark. Recolored cream `#FBF6EC` on transparent. |
 
 Sponsor marks are cream `#FBF6EC` on the dark grid. Color originals were recolored without changing the lettering.
