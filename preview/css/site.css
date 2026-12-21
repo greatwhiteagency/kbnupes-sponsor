@@ -513,6 +513,8 @@ a.sponsor:hover {
 }
 
 .sponsor img[src*="freedmens-financial.png"] { transform: scale(0.82); }
+/* Tall dog-and-wordmark: larger than the square marks so the type stays readable, capped so the row does not tower over the other tiles. */
+.sponsor img[src*="groovy-greyhound.png"] { width: min(100%, 142px); height: auto; }
 
 .sponsor-name {
   font-size: 0.82rem;
